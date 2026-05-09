@@ -1,0 +1,10 @@
+__pycache__
+*.py[cod]
+.git
+.gitignore
+.cursor
+*.md
+.env
+bot.env
+*.db
+agent-transcripts
